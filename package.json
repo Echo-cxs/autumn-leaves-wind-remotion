@@ -1,0 +1,27 @@
+{
+  "name": "autumn-leaves-wind-remotion",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "1080x1080 12s Remotion procedural illustration short inspired by autumn leaves blowing across a sunlit plaster facade, structured in vibe-motion style.",
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "compositions": "remotion compositions",
+    "render": "node scripts/render.mjs",
+    "still": "remotion still AutumnLeavesWind out/preview.png --frame=150",
+    "audio": "python3 scripts/generate-audio.py",
+    "verify": "remotion compositions"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.438",
+    "@remotion/renderer": "4.0.438",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.438"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4"
+  }
+}
